@@ -1,0 +1,17 @@
+
+2025-11-25 19:08:17 | jzuluaga | User logged in.
+2025-11-25 19:09:00 | jzuluaga | User logged in.
+2025-11-25 19:09:02 | jzuluaga | Displayed people list.
+2025-11-25 19:09:09 | jzuluaga | Person deleted (ID: 1).
+2025-11-25 19:09:12 | jzuluaga | Saved file people.csv.
+2025-11-25 19:09:17 | jzuluaga | Displayed people list.
+2025-11-25 19:11:17 | jzuluaga | Person added (ID: 1).
+2025-11-25 19:12:01 | jzuluaga | Person added (ID: 2).
+2025-11-25 19:12:09 | jzuluaga | Saved file people.csv.
+2025-11-25 19:23:16 | jzuluaga | User logged in.
+2025-11-25 19:24:30 | jzuluaga | Person added (ID: 3).
+2025-11-25 19:24:40 | jzuluaga | Displayed people list.
+2025-11-25 19:25:14 | jzuluaga | Person edited (ID: 1).
+2025-11-25 19:25:50 | jzuluaga | Displayed people list.
+2025-11-25 19:25:59 | jzuluaga | Showed report by city.
+2025-11-25 19:26:38 | jzuluaga | Saved file people.csv.

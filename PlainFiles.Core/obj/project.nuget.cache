@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "MvyS0rQbI80=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Edisson\\Desktop\\3 semestre\\Estructura de datos\\Trabajo Final\\PlainFiles.Core\\PlainFiles.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Edisson\\.nuget\\packages\\csvhelper\\33.1.0\\csvhelper.33.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

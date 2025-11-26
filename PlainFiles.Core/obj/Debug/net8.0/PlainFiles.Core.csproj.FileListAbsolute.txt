@@ -1,0 +1,13 @@
+C:\Users\Edisson\Desktop\3 semestre\Estructura de datos\Trabajo Final\PlainFiles.Core\bin\Debug\net8.0\PlainFiles.Core.deps.json
+C:\Users\Edisson\Desktop\3 semestre\Estructura de datos\Trabajo Final\PlainFiles.Core\bin\Debug\net8.0\PlainFiles.Core.dll
+C:\Users\Edisson\Desktop\3 semestre\Estructura de datos\Trabajo Final\PlainFiles.Core\bin\Debug\net8.0\PlainFiles.Core.pdb
+C:\Users\Edisson\Desktop\3 semestre\Estructura de datos\Trabajo Final\PlainFiles.Core\obj\Debug\net8.0\PlainFiles.Core.csproj.AssemblyReference.cache
+C:\Users\Edisson\Desktop\3 semestre\Estructura de datos\Trabajo Final\PlainFiles.Core\obj\Debug\net8.0\PlainFiles.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Edisson\Desktop\3 semestre\Estructura de datos\Trabajo Final\PlainFiles.Core\obj\Debug\net8.0\PlainFiles.Core.AssemblyInfoInputs.cache
+C:\Users\Edisson\Desktop\3 semestre\Estructura de datos\Trabajo Final\PlainFiles.Core\obj\Debug\net8.0\PlainFiles.Core.AssemblyInfo.cs
+C:\Users\Edisson\Desktop\3 semestre\Estructura de datos\Trabajo Final\PlainFiles.Core\obj\Debug\net8.0\PlainFiles.Core.csproj.CoreCompileInputs.cache
+C:\Users\Edisson\Desktop\3 semestre\Estructura de datos\Trabajo Final\PlainFiles.Core\obj\Debug\net8.0\PlainFiles.Core.sourcelink.json
+C:\Users\Edisson\Desktop\3 semestre\Estructura de datos\Trabajo Final\PlainFiles.Core\obj\Debug\net8.0\PlainFiles.Core.dll
+C:\Users\Edisson\Desktop\3 semestre\Estructura de datos\Trabajo Final\PlainFiles.Core\obj\Debug\net8.0\refint\PlainFiles.Core.dll
+C:\Users\Edisson\Desktop\3 semestre\Estructura de datos\Trabajo Final\PlainFiles.Core\obj\Debug\net8.0\PlainFiles.Core.pdb
+C:\Users\Edisson\Desktop\3 semestre\Estructura de datos\Trabajo Final\PlainFiles.Core\obj\Debug\net8.0\ref\PlainFiles.Core.dll
